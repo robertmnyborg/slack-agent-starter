@@ -1,0 +1,4 @@
+node_modules/
+.env
+CONTEXT.md
+.claude-verified

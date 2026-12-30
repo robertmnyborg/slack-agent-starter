@@ -1,0 +1,4 @@
+{
+  "Acme": { "owner": "Dana", "stage": "Trial", "seats": 12, "lastContact": "2026-12-02" },
+  "Globex": { "owner": "Sam", "stage": "Customer", "seats": 140, "lastContact": "2026-11-18" }
+}
